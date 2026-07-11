@@ -1,0 +1,16 @@
+{
+	"name": "Namma Metro Navigator",
+	"short_name": "Namma Metro Navigator",
+	"description": "Minimalistic and opinionated app for navigating the Namma Metro subway network",
+	"start_url": ".",
+	"scope": ".",
+	"display": "standalone",
+	"orientation": "portrait",
+	"background_color": "#f5f5f5",
+	"theme_color": "#8C2877",
+	"icons": [
+		{ "src": "icon-192.png", "type": "image/png", "sizes": "192x192", "purpose": "any" },
+		{ "src": "icon-512.png", "type": "image/png", "sizes": "512x512", "purpose": "any" },
+		{ "src": "icon-maskable-512.png", "type": "image/png", "sizes": "512x512", "purpose": "maskable" }
+	]
+}
